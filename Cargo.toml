@@ -1,0 +1,44 @@
+[package]
+name = "bugleys"
+version = "7.3.0"
+edition = "2021"
+license = "MIT"
+description = "Faithful Rust port of bugleys (Baileys 7.3.0) — the WhatsApp Web API library"
+repository = "https://github.com/naut21/bugleys-rs"
+
+[dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "net", "fs", "io-util"] }
+tokio-tungstenite = { version = "0.24", features = ["rustls-tls-webpki-roots"] }
+rustls = { version = "0.23", default-features = false, features = ["ring"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls-webpki-roots", "json"] }
+futures-util = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "1"
+rand = "0.8"
+base64 = "0.22"
+hex = "0.4"
+flate2 = "1"
+aes = "0.8"
+aes-gcm = "0.10"
+cbc = { version = "0.1", features = ["alloc"] }
+ctr = "0.9"
+cipher = { version = "0.4", features = ["block-padding"] }
+sha2 = "0.10"
+md-5 = "0.10"
+hmac = "0.12"
+hkdf = "0.12"
+pbkdf2 = "0.12"
+x25519-dalek = { version = "2", features = ["static_secrets"] }
+ed25519-dalek = { version = "2", features = ["rand_core"] }
+curve25519-dalek = "4"
+regex = "1"
+lru = "0.12"
+once_cell = "1"
+rusqlite = { version = "0.32", features = ["bundled"] }
+prost-reflect = { version = "0.16.5", features = ["serde"] }
+lofty = { version = "0.22", default-features = false }
+
+[dev-dependencies]
+tempfile = "3"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "net", "fs", "io-util", "test-util"] }

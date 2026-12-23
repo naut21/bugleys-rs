@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 248" width="1120" height="248" role="img" aria-labelledby="title desc">
+  <title id="title">Bugleys RS</title>
+  <desc id="desc">A WhatsApp Web library for Rust</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".4">
+      <stop stop-color="#0a1820"/><stop offset="1" stop-color="#103c3b"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#8eedcf" opacity=".22"/>
+    </pattern>
+  </defs>
+  <rect width="1120" height="248" rx="24" fill="url(#bg)"/>
+  <path fill="url(#dots)" d="M640 0h456q24 0 24 24v200q0 24-24 24H640z"/>
+  <g fill="none" stroke="#69e5ba" stroke-width="2" opacity=".22">
+    <circle cx="928" cy="124" r="112"/><circle cx="928" cy="124" r="148"/><circle cx="928" cy="124" r="184"/>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif">
+    <text x="64" y="129" font-weight="bold" font-size="89" letter-spacing="-4" fill="#f4fcfa">Bugleys<tspan fill="#69e5ba">.rs</tspan></text>
+    <text x="70" y="181" font-size="28" fill="#c5dfdc">A WhatsApp Web library for Rust</text>
+  </g>
+  <g transform="translate(928 124)" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-75 75l8-42a75 75 0 1 1 31 33z" fill="#69e5ba" stroke="#69e5ba" stroke-width="8"/>
+    <path d="M-28-22l-24 22 24 22m56-44L52 0 28 22M9-32L-9 32" fill="none" stroke="#103632" stroke-width="11"/>
+  </g>
+</svg>

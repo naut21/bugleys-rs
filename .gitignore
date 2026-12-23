@@ -1,0 +1,10 @@
+/target
+**/*.rs.bk
+.DS_Store
+/creds.json
+/auth_info_baileys/
+/auth_info/
+.env
+.env.local
+*.sqlite-wal
+*.sqlite-shm
